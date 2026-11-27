@@ -1,0 +1,6 @@
+/home/li-junye/rm-homework1/build/CMakeFiles/homework1.dir
+/home/li-junye/rm-homework1/build/CMakeFiles/color.dir
+/home/li-junye/rm-homework1/build/CMakeFiles/homework2_1.dir
+/home/li-junye/rm-homework1/build/CMakeFiles/homework2_2.dir
+/home/li-junye/rm-homework1/build/CMakeFiles/edit_cache.dir
+/home/li-junye/rm-homework1/build/CMakeFiles/rebuild_cache.dir
